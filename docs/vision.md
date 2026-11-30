@@ -20,9 +20,11 @@ translated from Dutch):
   home-cooked food, which his wife often makes: he doesn't know what went into it, and part of it
   can't be seen. Hidden ingredients (molten goat cheese in a salad with nuts) add significantly
   to the calories. (Frank, 2026-11-30)
-- **Users:** Frank alone. (Frank, 2026-11-30) So no accounts, sharing or distribution to others. (Claude, 2026-11-30, follows from his answer; to confirm)
+- **Users:** Frank alone. (Frank, 2026-11-30) So no accounts, sharing or distribution to others. (Claude, 2026-11-30; confirmed by Frank, 2026-11-30)
 - **Core:** Effort is acceptable when it pays off: more than a photo a day is fine, as long as the
   recommendations are good. (Frank, 2026-11-30, answer 3 of "how much effort per day")
+  A rough calorie estimate is already worth having: today he tracks nothing, and any awareness
+  helps him eat mindfully. (Frank, 2026-11-30)
 
 ## Features
 
@@ -30,15 +32,16 @@ Each feature is marked with its increment, or "none yet".
 
 | # | Feature | Increment | Source |
 | --- | --- | --- | --- |
-| F1 | Count calories from photos of meals | none yet | Frank, 2026-11-30 |
-| F2 | Regulate sleep better | none yet | Frank, 2026-11-30 |
-| F3 | Track biomedical data about himself on the phone | none yet | Frank, 2026-11-30 |
-| F1a | Optional hint with a meal photo, spoken, saying what is in it that can't be seen ("there's molten goat cheese under the nuts"), so the estimate improves | none yet | Frank, 2026-11-30 |
+| F1 | Count calories from photos of meals | PI-1 | Frank, 2026-11-30 |
+| F2 | Regulate sleep better | PI-1 | Frank, 2026-11-30 |
+| F3 | Track biomedical data about himself on the phone | PI-1 | Frank, 2026-11-30 |
+| F1a | Optional hint with a meal photo, spoken, saying what is in it that can't be seen ("there's molten goat cheese under the nuts"), so the estimate improves | PI-1 | Frank, 2026-11-30 |
+| F5 | Track movement from the phone's own sensors, GPS and inference: steps, cycling, and time sitting still (work, gaming) | PI-1 | Frank, 2026-11-30 |
 | F4 | Recommendations, based on the tracked data, that make his life healthier | none yet | Frank, 2026-11-30 |
 
 ## Increments
 
-*(to interview)*
+- **PI-1:** calories from photos with hints (F1, F1a), sleep (F2, F3) and movement (F5). (Frank, 2026-11-30)
 
 ## Viability hypothesis and MVPs
 
