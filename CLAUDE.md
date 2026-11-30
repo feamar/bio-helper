@@ -9,6 +9,11 @@ This project is built with mlmd, followed by hand until the mlmd plugin exists. 
 `docs/mlmd/process.md` (copied from AlexTavor/mlmd at `1fe46d7`, 2026-11-03). Read it before
 starting any document; the next step is always the next document of the current phase.
 
+## Operator
+
+Frank runs the process. He knows the technology best (Frank, 2026-11-30): the foundation check
+points its go-deeper suggestions at the rules, the footguns and the technical assumptions.
+
 ## Reading order
 
 1. `docs/vision.md`
