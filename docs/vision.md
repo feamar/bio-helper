@@ -56,7 +56,11 @@ Each feature is marked with its increment, or "none yet".
 
 - **Device:** Frank's Android phone, a OnePlus Nord CE 5 (Frank, 2026-11-30; model from memory, to
   check on the phone before the stack is chosen). Android only; no iPhone. (Frank, 2026-11-30)
-- *(to interview: privacy, languages)*
+- **Privacy:** all data may go to the cloud (meal photos, hints, sleep, movement), anonymously:
+  no location data and no personal data leave the phone (Frank, 2026-11-30; rule R1).
+- **Image recognition:** a cloud AI model. Frank prefers OpenAI (he has ChatGPT), Anthropic is the
+  alternative (Frank, 2026-11-30). Which one is decided in stack.md (OQ-2).
+- *(to interview: languages)*
 
 ## What the architecture must keep possible
 
