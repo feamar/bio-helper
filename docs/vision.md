@@ -17,7 +17,7 @@ translated from Dutch):
 > now.
 
 - **Problem:** *(to interview)*
-- **Users:** *(to interview)*
+- **Users:** Frank alone. No other people use it, now or in a later increment that is planned today; no accounts, sharing or distribution to others. (Frank, 2026-11-30)
 - **Core:** *(to interview)*
 
 ## Features
