@@ -3,7 +3,7 @@
 *Requirements · `docs/vision.md` · Decide the whole product: what it is, and which increment each
 feature belongs to.*
 
-Status: interview started 2026-11-30. Sections marked *(to interview)* are still empty.
+Status: interview done 2026-11-30; waiting for its design review (W2).
 
 ## Problem, users and core
 
@@ -37,6 +37,7 @@ Each feature is marked with its increment, or "none yet".
 | F3 | Track biomedical data about himself on the phone | PI-1 | Frank, 2026-11-30 |
 | F1a | Optional hint with a meal photo, spoken, saying what is in it that can't be seen ("there's molten goat cheese under the nuts"), so the estimate improves | PI-1 | Frank, 2026-11-30 |
 | F5 | Track movement from the phone's own sensors, GPS and inference: steps, cycling, and time sitting still (work, gaming) | PI-1 | Frank, 2026-11-30 |
+| F6 | Take in weight from a smart scale | none yet | Frank, 2026-11-30 |
 | F4 | Recommendations, based on the tracked data, that make his life healthier | PI-2 | Frank, 2026-11-30 |
 
 ## Increments
@@ -73,4 +74,8 @@ Each feature is marked with its increment, or "none yet".
 
 ## What the architecture must keep possible
 
-*(to interview)*
+- **Recommendations (F4, PI-2):** need weeks of history. Every measurement and meal is kept, with
+  its type, its time and its source, not only daily totals. (Claude, 2026-11-30, so PI-2 needs no
+  migration)
+- **Weight from a smart scale (F6):** a new source and type joins without a rebuild: the data
+  format is open to new types and sources. (Frank, 2026-11-30, chose weight over wearables)
