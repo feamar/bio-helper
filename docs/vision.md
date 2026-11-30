@@ -34,9 +34,10 @@ Each feature is marked with its increment, or "none yet".
 | --- | --- | --- | --- |
 | F1 | Count calories from photos of meals | PI-1 | Frank, 2026-11-30 |
 | F2 | Regulate sleep better | PI-2 | Frank, 2026-11-30 |
-| F3 | Track biomedical data about himself on the phone | PI-1 | Frank, 2026-11-30 |
+| F3 | Track sleep on the phone (onset, wake time, duration) | PI-1 | Frank, 2026-11-30 |
 | F1a | Optional hint with a meal photo, spoken, saying what is in it that can't be seen ("there's molten goat cheese under the nuts"), so the estimate improves | PI-1 | Frank, 2026-11-30 |
 | F5 | Track movement from the phone's own sensors, GPS and inference: steps, cycling, and time sitting still (work, gaming) | PI-1 | Frank, 2026-11-30 |
+| F3b | Track other biomedical data about himself (the rest of his original wish) | none yet | Frank, 2026-11-30; split from F3 by Claude, 2026-11-30, review V8 |
 | F6 | Take in weight from a smart scale | none yet | Frank, 2026-11-30 |
 | F4 | Recommendations, based on the tracked data, that make his life healthier | PI-2 | Frank, 2026-11-30 |
 
@@ -55,15 +56,15 @@ Each feature is marked with its increment, or "none yet".
 
 ## Constraints and quality levels
 
-- **Device:** Frank's Android phone, a OnePlus Nord CE 5 (Frank, 2026-11-30; model from memory, to
-  check on the phone before the stack is chosen). Android only; no iPhone. (Frank, 2026-11-30)
+- **Device:** Frank's Android phone, a OnePlus Nord CE 5 (Frank, 2026-11-30; model from memory; Claude checks it
+  on the phone in the first PoC, A4). Android only; no iPhone. (Frank, 2026-11-30)
 - **Privacy:** all data may go to the cloud (meal photos, hints, sleep, movement), anonymously:
   no location data and no personal data leave the phone (Frank, 2026-11-30; rule R1, agreed by Frank, 2026-11-30).
 - **Shape: hybrid.** The app gathers what the phone measures (sleep, movement) and stores it
   locally or pushes it to a data repository. A chat with an AI model (ChatGPT or Claude, under
   Frank's own account) reads that data and does the rest: meals from photos and hints, and later
   the analysis and recommendations. If it doesn't work, the shape is redone. (Frank, 2026-11-30)
-  What architecture.md must settle for it: meals from the chat stored with their time (the MVP
+  What architecture.md must settle for it (Claude, 2026-11-30): meals from the chat stored with their time (the MVP
   verdict needs it); what starts the Sunday check, since a chat can't start a conversation; a
   fixed prompt so estimates don't drift between chats; the phone's credentials for the data
   repository; failed pushes without network; the app and the chat writing the same data.
@@ -79,3 +80,8 @@ Each feature is marked with its increment, or "none yet".
   migration)
 - **Weight from a smart scale (F6):** a new source and type joins without a rebuild: the data
   format is open to new types and sources. (Frank, 2026-11-30, chose weight over wearables)
+- **How advice reaches Frank (F4, F2, PI-2):** a chat can't start a conversation, so the app must
+  be able to show a notification from data the chat writes back. (Claude, 2026-11-30, review V10)
+- **Regulating sleep (F2, PI-2):** may need the app to schedule reminders or alarms itself. Kept
+  possible by the same notification path; whether more is needed is OQ-6. (Claude, 2026-11-30,
+  review V10)
