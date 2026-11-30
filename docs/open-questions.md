@@ -8,3 +8,4 @@ States: **proposed** (a default exists, work proceeds on it until Frank rules) o
 
 | # | Question | Level | State | Default / trigger | Needed by |
 | --- | --- | --- | --- | --- | --- |
+| OQ-1 | How is the MVP verdict judged: how many evenings, over which weeks, and how does the app know Frank ate in the evening? | medium | proposed | The last 2 weeks of the 4; an evening counts as eating when there is a meal photo after dinner (needs A3) | MVP mindful eating |

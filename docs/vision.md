@@ -49,7 +49,8 @@ Each feature is marked with its increment, or "none yet".
 
 ## Viability hypothesis and MVPs
 
-*(to interview)*
+- **MVP mindful eating** (`docs/mvp/mindful-eating.md`): seeing his own data makes Frank stop
+  eating after dinner. Grouped increments: PI-1. (Frank, 2026-11-30)
 
 ## Constraints and quality levels
 
