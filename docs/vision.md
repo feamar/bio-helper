@@ -16,9 +16,13 @@ translated from Dutch):
 > phone. Based on that, I want recommendations that make my life healthier and better than it is
 > now.
 
-- **Problem:** *(to interview)*
+- **Problem:** Frank counted calories fully by hand before, and it stopped being feasible for
+  home-cooked food, which his wife often makes: he doesn't know what went into it, and part of it
+  can't be seen. Hidden ingredients (molten goat cheese in a salad with nuts) add significantly
+  to the calories. (Frank, 2026-11-30)
 - **Users:** Frank alone. (Frank, 2026-11-30) So no accounts, sharing or distribution to others. (Claude, 2026-11-30, follows from his answer; to confirm)
-- **Core:** *(to interview)*
+- **Core:** Effort is acceptable when it pays off: more than a photo a day is fine, as long as the
+  recommendations are good. (Frank, 2026-11-30, answer 3 of "how much effort per day")
 
 ## Features
 
@@ -29,6 +33,7 @@ Each feature is marked with its increment, or "none yet".
 | F1 | Count calories from photos of meals | none yet | Frank, 2026-11-30 |
 | F2 | Regulate sleep better | none yet | Frank, 2026-11-30 |
 | F3 | Track biomedical data about himself on the phone | none yet | Frank, 2026-11-30 |
+| F1a | Optional hint with a meal photo, spoken, saying what is in it that can't be seen ("there's molten goat cheese under the nuts"), so the estimate improves | none yet | Frank, 2026-11-30 |
 | F4 | Recommendations, based on the tracked data, that make his life healthier | none yet | Frank, 2026-11-30 |
 
 ## Increments
