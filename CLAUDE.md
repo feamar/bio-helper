@@ -2,12 +2,17 @@
 
 A phone app that checks everything about Frank's health with as little effort as possible, and
 turns what it measures into recommendations that make his life healthier. First features in view:
-counting calories from photos of meals, and regulating sleep from biomedical data tracked on the
-phone. What the product is and in which order it is built is decided in `docs/vision.md`, not here.
+counting calories from photos of meals, and tracking sleep and movement on the phone;
+recommendations and sleep regulation follow. What the product is and in which order it is built is decided in `docs/vision.md`, not here.
 
 This project is built with mlmd, followed by hand until the mlmd plugin exists. The process is in
 `docs/mlmd/process.md` (copied from AlexTavor/mlmd at `1fe46d7`, 2026-11-03). Read it before
 starting any document; the next step is always the next document of the current phase.
+
+## Operator
+
+Frank runs the process. He knows the technology best (Frank, 2026-11-30): the foundation check
+points its go-deeper suggestions at the rules, the footguns and the technical assumptions.
 
 ## Reading order
 
