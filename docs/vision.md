@@ -45,7 +45,7 @@ Each feature is marked with its increment, or "none yet".
   It collects and shows data; it gives no advice. (Frank, 2026-11-30)
 - **PI-2:** recommendations (F4), once there are a few weeks of data. (Frank, 2026-11-30)
   Regulating sleep (F2) moves with them, since regulating is advice; PI-1 only tracks sleep.
-  (Claude, 2026-11-30; to confirm)
+  (Claude, 2026-11-30; confirmed by Frank, 2026-11-30)
 
 ## Viability hypothesis and MVPs
 
@@ -54,7 +54,9 @@ Each feature is marked with its increment, or "none yet".
 
 ## Constraints and quality levels
 
-*(to interview: devices, speed, privacy, languages)*
+- **Device:** Frank's Android phone, a OnePlus Nord CE 5 (Frank, 2026-11-30; model from memory, to
+  check on the phone before the stack is chosen). Android only; no iPhone. (Frank, 2026-11-30)
+- *(to interview: privacy, languages)*
 
 ## What the architecture must keep possible
 

@@ -25,6 +25,11 @@ How many evenings count, and over which weeks, is open (OQ-1).
 
 ## Decisions
 
+- "After 20:00" is a time of day; Frank's "2000" is not kcal. (Claude, 2026-11-30; confirmed by Frank, 2026-11-30)
+- A3 is checked weekly during PI-1, on Sunday around 16:00 (Europe/Amsterdam): Frank compares the
+  week's evenings with the photos. (Frank, 2026-11-30) Whether the app prompts him for it is the
+  PRD's to decide.
+
 - PI-1 tests a hypothesis, so it is an MVP. (Frank, 2026-11-30)
 
 ## Verdict
