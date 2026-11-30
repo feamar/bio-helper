@@ -1,0 +1,22 @@
+{
+  "title": "Bio-helper",
+  "batches": [
+    {"id": "1-0", "name": "PI-1 requirements, design and plan",
+     "goal": "Decide the product and the first increment, divide it into components, prove the risky assumptions, and plan the build.",
+     "exit_criteria": "vision.md, the PRD, behaviors.md, the scenarios, architecture.md, stack.md and the build plan are ready by process.md's Ready-when lists, and their reviews are settled."}
+  ],
+  "tracks": ["DOCS"],
+  "items": [
+    {"id": "W1", "title": "vision.md: interview", "batch": "1-0", "track": "DOCS", "depends_on": [], "size": "M", "risk": "low", "delivers": []},
+    {"id": "W2", "title": "vision.md: design review (fresh session)", "batch": "1-0", "track": "DOCS", "depends_on": ["W1"], "size": "S", "risk": "low", "delivers": []},
+    {"id": "W3", "title": "PI-1 PRD (and MVP document, if there is a hypothesis)", "batch": "1-0", "track": "DOCS", "depends_on": ["W2"], "size": "M", "risk": "low", "delivers": []},
+    {"id": "W4", "title": "behaviors.md for PI-1, and its design review", "batch": "1-0", "track": "DOCS", "depends_on": ["W3"], "size": "M", "risk": "low", "delivers": []},
+    {"id": "W5", "title": "features/*.feature for PI-1", "batch": "1-0", "track": "DOCS", "depends_on": ["W4"], "size": "M", "risk": "low", "delivers": []},
+    {"id": "W6", "title": "Medium open questions for PI-1", "batch": "1-0", "track": "DOCS", "depends_on": ["W4"], "size": "S", "risk": "low", "delivers": []},
+    {"id": "W7", "title": "architecture.md, with walk-throughs and review", "batch": "1-0", "track": "DOCS", "depends_on": ["W4"], "size": "M", "risk": "medium", "delivers": []},
+    {"id": "W8", "title": "stack.md and step definitions", "batch": "1-0", "track": "DOCS", "depends_on": ["W5", "W7"], "size": "M", "risk": "medium", "delivers": []},
+    {"id": "W9", "title": "PoCs for high-fragility assumptions", "batch": "1-0", "track": "DOCS", "depends_on": ["W8"], "size": "L", "risk": "high", "delivers": [], "note": "Likely candidates: photo-to-calories accuracy, reading sleep data on the phone. Decided by assumptions.md."},
+    {"id": "W10", "title": "PI-1 build plan and gates", "batch": "1-0", "track": "DOCS", "depends_on": ["W6", "W9"], "size": "M", "risk": "low", "delivers": []},
+    {"id": "W11", "title": "Use PI-1's release", "batch": "1-0", "track": "DOCS", "depends_on": ["W10"], "size": "S", "risk": "low", "delivers": [], "operator": true, "note": "Placeholder final item; W10 puts the build cycles in front of it."}
+  ]
+}
