@@ -33,15 +33,19 @@ Each feature is marked with its increment, or "none yet".
 | # | Feature | Increment | Source |
 | --- | --- | --- | --- |
 | F1 | Count calories from photos of meals | PI-1 | Frank, 2026-11-30 |
-| F2 | Regulate sleep better | PI-1 | Frank, 2026-11-30 |
+| F2 | Regulate sleep better | PI-2 | Frank, 2026-11-30 |
 | F3 | Track biomedical data about himself on the phone | PI-1 | Frank, 2026-11-30 |
 | F1a | Optional hint with a meal photo, spoken, saying what is in it that can't be seen ("there's molten goat cheese under the nuts"), so the estimate improves | PI-1 | Frank, 2026-11-30 |
 | F5 | Track movement from the phone's own sensors, GPS and inference: steps, cycling, and time sitting still (work, gaming) | PI-1 | Frank, 2026-11-30 |
-| F4 | Recommendations, based on the tracked data, that make his life healthier | none yet | Frank, 2026-11-30 |
+| F4 | Recommendations, based on the tracked data, that make his life healthier | PI-2 | Frank, 2026-11-30 |
 
 ## Increments
 
-- **PI-1:** calories from photos with hints (F1, F1a), sleep (F2, F3) and movement (F5). (Frank, 2026-11-30)
+- **PI-1:** calories from photos with hints (F1, F1a), sleep data (F3) and movement (F5).
+  It collects and shows data; it gives no advice. (Frank, 2026-11-30)
+- **PI-2:** recommendations (F4), once there are a few weeks of data. (Frank, 2026-11-30)
+  Regulating sleep (F2) moves with them, since regulating is advice; PI-1 only tracks sleep.
+  (Claude, 2026-11-30; to confirm)
 
 ## Viability hypothesis and MVPs
 
