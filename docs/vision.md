@@ -58,8 +58,16 @@ Each feature is marked with its increment, or "none yet".
   check on the phone before the stack is chosen). Android only; no iPhone. (Frank, 2026-11-30)
 - **Privacy:** all data may go to the cloud (meal photos, hints, sleep, movement), anonymously:
   no location data and no personal data leave the phone (Frank, 2026-11-30; rule R1, agreed by Frank, 2026-11-30).
-- **Image recognition:** a cloud AI model. Frank prefers OpenAI (he has ChatGPT), Anthropic is the
-  alternative (Frank, 2026-11-30). Which one is decided in stack.md (OQ-2).
+- **Shape: hybrid.** The app gathers what the phone measures (sleep, movement) and stores it
+  locally or pushes it to a data repository. A chat with an AI model (ChatGPT or Claude, under
+  Frank's own account) reads that data and does the rest: meals from photos and hints, and later
+  the analysis and recommendations. If it doesn't work, the shape is redone. (Frank, 2026-11-30)
+  What architecture.md must settle for it: meals from the chat stored with their time (the MVP
+  verdict needs it); what starts the Sunday check, since a chat can't start a conversation; a
+  fixed prompt so estimates don't drift between chats; the phone's credentials for the data
+  repository; failed pushes without network; the app and the chat writing the same data.
+- **AI provider:** Frank prefers OpenAI (he has ChatGPT), Anthropic is the alternative (Frank,
+  2026-11-30). Decided in stack.md (OQ-2).
 - **Languages:** Dutch and English for the app and the hints; Danish too if possible. (Frank,
   2026-11-30)
 
